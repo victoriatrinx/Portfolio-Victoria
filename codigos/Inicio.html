@@ -1,40 +1,74 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-tema="claro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <meta name="description" content="Portfólio de Victória Eduarda, estudante de Informática para Internet e desenvolvedora Front-end em formação.">
+
+    <title>Victória Eduarda | Portfólio</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="main.js" defer></script>
 </head>
+
 <body>
-    
+
+    <button class="tema-btn" id="alternar-tema" type="button" aria-label="Ativar modo escuro">
+        <span id="icone-tema">☾</span>
+    </button>
+
     <div class="container">
-         <header>
 
-           <img src="../imagens/minha foto.jpeg" width="112px" height="112px" alt="minha foto">
-           <p>victória Eduarda Cantanhede medeiros</p>
-           <p>Desenvolvedora Front-end no Programa Trilhas</p>
+        <main class="home-layout">
 
-         </header>
-        <main class="inicio">
-            <nav>
-                <a href="sobre-mim.html">Sobre mim</a>
-                <a href="projetos.html">Meus projetos</a>
-                <a href="https://drive.google.com/drive/folders/1QUSJ6GYZCSl5SmaUBOLP6bizUQ65AMc6?usp=sharing" target="_blank">Acesse os meus certificados</a>
+            <section class="perfil">
+
+                <header>
+                    <img src="../imagens/minha foto.jpeg"
+                         alt="Foto de Victória Eduarda">
+
+                    <h1>Victória Eduarda Cantanhede Medeiros</h1>
+
+                    <p>Desenvolvedora Front-end em formação</p>
+                    <span class="programa">Programa Trilhas | IFMA</span>
+                </header>
+
+                <footer>
+                    <a href="https://www.linkedin.com/in/vict%C3%B3ria-eduarda-cantanhede-medeiros-474673443/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <img src="../imagens/LinkedIn.jpg" alt="">
+                    </a>
+
+                    <a href="https://github.com/victoriatrinx"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="GitHub">
+                        <img src="../imagens/GitHub.jpg" alt="">
+                    </a>
+                </footer>
+
+            </section>
+
+            <nav class="inicio" aria-label="Navegação principal">
+
+                <a href="sobre-mim.html">Sobre mim <span>→</span></a>
+
+                <a href="projetos.html">Meus projetos <span>→</span></a>
+
+                <a href="https://drive.google.com/drive/folders/1QUSJ6GYZCSl5SmaUBOLP6bizUQ65AMc6?usp=sharing"
+                   target="_blank" rel="noopener noreferrer">
+                    Meus certificados <span>→</span>
+                </a>
+
             </nav>
+
         </main>
-        <footer>
-            <a href="https://www.linkedin.com/in/vict%C3%B3ria-eduarda-cantanhede-medeiros-474673443/" target="_blank"><img src="../imagens/LinkedIn.jpg" alt="imagem do linkedin"></a>
-            <a href="https://github.com/victoriatrinx" target="_blank"><img src="../imagens/GitHub.jpg" alt="imagem do github"></a>
-
-
-
-
-        </footer>
 
     </div>
-
-
+ 
 </body>
 </html>
