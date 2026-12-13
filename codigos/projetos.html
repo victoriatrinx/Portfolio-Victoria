@@ -1,55 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-tema="claro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>projetos</title>
+
+    <title>Meus projetos</title>
+
     <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="main.js" defer></script>
 </head>
+
 <body>
-    <div class="container">
-        <header>
 
-            <img src="../imagens/minha foto.jpeg" width="112px" height="112px" alt="minha foto">
-            <p>victória Eduarda Cantanhede medeiros</p>
-            <p>Desenvolvedora Front-end no Programa Trilhas</p>
+    <button class="tema-btn" id="alternar-tema" aria-label="Ativar modo escuro">
+        <span id="icone-tema">☾</span>
+    </button>
 
+    <div class="container pagina-projetos">
+
+        <header class="topo-projetos">
+            <a href="Inicio.html" class="voltar-inicio">← Página inicial</a>
+
+            <p class="etiqueta">PORTFÓLIO</p>
+            <h1>Meus projetos</h1>
+
+            <p class="descricao-pagina">
+                Conheça alguns dos projetos e exercícios que desenvolvi
+                durante meus estudos.
+            </p>
         </header>
-        <main class="projetos">
-            <div class="card">
-                <div class="miniatura">
-                    <img src="../imagens/img-projeto-ifonund.png" alt="img quadriculada">
+
+        <main>
+
+            <!-- ÁREA DOS FILTROS -->
+            <nav class="filtros-projetos" aria-label="Categorias de projetos">
+
+                <button class="filtro ativo" data-categoria="todos">
+                    Todos
+                </button>
+
+                <button class="filtro" data-categoria="html">
+                    Projetos HTML
+                </button>
+
+                <button class="filtro" data-categoria="trilhas">
+                    Exercícios Trilhas
+                </button>
+
+                <button class="filtro" data-categoria="outros">
+                    Outros projetos
+                </button>
+
+            </nav>
+
+            <!-- GRADE DOS PROJETOS -->
+            <section class="grade-projetos" id="grade-projetos">
+
+                <!-- Os cartões serão adicionados pelo JavaScript. -->
+
+            </section>
+
+            <!-- MENSAGEM QUANDO NÃO HÁ PROJETOS -->
+            <p class="mensagem-vazia" id="mensagem-vazia">
+                Seus projetos aparecerão aqui quando forem adicionados.
+            </p>
+
+            <!-- ÁREA DE DETALHES -->
+            <section class="detalhes-projeto" id="detalhes-projeto" hidden>
+
+                <button class="botao-voltar" id="fechar-detalhes">
+                    ← Voltar aos projetos
+                </button>
+
+                <div class="detalhes-conteudo">
+
+                    <div class="detalhes-imagem">
+                        <img id="detalhe-imagem" src="" alt="">
+                    </div>
+
+                    <div class="detalhes-informacoes">
+
+                        <p class="etiqueta">DETALHES DO PROJETO</p>
+
+                        <h2 id="detalhe-titulo"></h2>
+
+                        <p id="detalhe-descricao"></p>
+
+                        <div class="campo-detalhe">
+                            <h3>Objetivo</h3>
+                            <p id="detalhe-objetivo"></p>
+                        </div>
+
+                        <div class="campo-detalhe">
+                            <h3>Tecnologias utilizadas</h3>
+                            <div id="detalhe-tecnologias" class="lista-tecnologias"></div>
+                        </div>
+
+                        <div class="campo-detalhe">
+                            <h3>Funcionalidades</h3>
+                            <ul id="detalhe-funcionalidades"></ul>
+                        </div>
+
+                        <div class="links-projeto">
+                            <a id="link-github" href="#" target="_blank" rel="noopener noreferrer">
+                                GitHub
+                            </a>
+
+                            <a id="link-aplicacao" href="#" target="_blank" rel="noopener noreferrer">
+                                Acessar aplicação
+                            </a>
+                        </div>
+
+                    </div>
+
                 </div>
-                <a href="https://github.com/victoriatrinx/achados-perdidos-ifma.git" target="_blank">Acessar projeto <span>&rarr;</span></a>
-            </div>
-            <div class="card">
-                <div class="miniatura">
-                    <img src="../imagens/aulas-do-trilhas-img.png" alt="img quadriculada">
-                </div>
-                <a href="https://github.com/victoriatrinx/programa-trilhas.git" target="_blank">Acessar projeto <span>&rarr;</span></a>
-            </div>
-            <div class="card">
-                <div class="miniatura">
-                    <img src="../imagens/img quadriculada.png" alt="img quadriculada">
-                </div>
-                <a href="" target="_blank">Acessar projeto <span>&rarr;</span></a>
-            </div>
-            <div class="card">
-                <div class="miniatura">
-                    <img src="../imagens/img quadriculada.png" alt="img quadriculada">
-                </div>
-                <a href="" target="_blank">Acessar projeto <span>&rarr;</span></a>
-            </div>
-            
+
+            </section>
+
         </main>
-        <footer>
-            <a href="https://www.linkedin.com/in/victória-eduarda-cantanhede-medeiros-474673443" target="_blank"><img src="../imagens/LinkedIn.jpg" alt="imagem do linkedin"></a>
-            <a href="https://github.com/victoriatrinx" target="_blank"><img src="../imagens/GitHub.jpg" alt="imagem do github"></a>
+
+        <footer class="rodape-projetos">
+            <a href="https://www.linkedin.com/in/vict%C3%B3ria-eduarda-cantanhede-medeiros-474673443/" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/victoriatrinx" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
         </footer>
 
     </div>
-
 
 </body>
 </html>
