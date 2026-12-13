@@ -1,39 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-tema="claro">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sobre mim</title>
+
+    <title>Sobre mim | Portfólio</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="main.js" defer></script>
 </head>
+
 <body>
-    <div class="container">
-        <header>
 
-            <img src="../imagens/minha foto.jpeg" width="112px" height="112px" alt="minha foto" >
-            <p>victória Eduarda Cantanhede medeiros</p>
-            <p>Desenvolvedora Front-end no Programa Trilhas</p>
+    <button class="tema-btn" id="alternar-tema" aria-label="Ativar modo escuro">
+        <span id="icone-tema">☾</span>
+    </button>
 
-        </header>
-        <main class="sobre">
-            <p>
-                Sou estudante de Informática para Internet no IFMA e desenvolvedora Front-end
-                em formação pelo Programa Trilhas. Tenho interesse por tecnologia e desenvolvimento web,
-                buscando aprimorar minhas habilidades por meio de estudos e projetos práticos.
-                <br>
-                Além da tecnologia, gosto de música e toco saxofone alto.
-                Também tenho interesse por desenho a lápis, uma forma de explorar minha criatividade. 
-                Meu objetivo é continuar aprendendo, desenvolver projetos e crescer profissionalmente 
-                na área de tecnologia.
-            </p>
+    <div class="container pagina-sobre">
+
+        <a href="Inicio.html" class="voltar-inicio">← Página inicial</a>
+
+        <main>
+
+            <section class="apresentacao-sobre">
+
+                <div class="foto-sobre">
+                    <img src="../imagens/minha foto.jpeg" alt="Foto de perfil">
+                </div>
+
+                <div class="texto-apresentacao">
+
+                    <p class="etiqueta">UM POUCO SOBRE MIM</p>
+
+                    <h1>Olá, sou a Victória!</h1>
+
+                    <p>
+                        Sou estudante de Informática para Internet no IFMA
+                        e desenvolvedora Front-end em formação pelo
+                        Programa Trilhas.
+                    </p>
+
+                    <p>
+                        Tenho interesse por tecnologia e desenvolvimento
+                        web, buscando aprimorar meus conhecimentos por
+                        meio dos estudos e da prática.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="bloco-sobre">
+
+                <h2>Formação e estudos</h2>
+
+                <p>
+                    Atualmente, curso Técnico em Informática para Internet
+                    no Instituto Federal do Maranhão (IFMA) e participo
+                    do Programa Trilhas, onde venho desenvolvendo
+                    conhecimentos na área de tecnologia.
+                </p>
+
+            </section>
+
+            <section class="bloco-sobre">
+
+                <h2>Além da tecnologia</h2>
+
+                <p>
+                    Também gosto de música e toco saxofone alto.
+                    Tenho interesse por desenho a lápis, uma atividade
+                    que me permite explorar minha criatividade.
+                </p>
+
+            </section>
+
+            <section class="bloco-sobre objetivo-sobre">
+
+                <h2>Meus objetivos</h2>
+
+                <p>
+                    Meu objetivo é continuar aprendendo, desenvolver
+                    projetos que coloquem meus conhecimentos em prática
+                    e crescer profissionalmente na área de tecnologia.
+                </p>
+
+            </section>
+
         </main>
 
+        <footer class="redes-sobre">
 
-        <footer>
-                <a href="https://www.linkedin.com/in/victória-eduarda-cantanhede-medeiros-474673443" target="_blank"><img src="../imagens/LinkedIn.jpg" alt="imagem do linkedin"></a>
-                <a href="https://github.com/victoriatrinx" target="_blank"><img src="../imagens/GitHub.jpg" alt="imagem do github"></a>
-            </footer>
+            <a href="https://www.linkedin.com/in/vict%C3%B3ria-eduarda-cantanhede-medeiros-474673443/"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/victoriatrinx"
+               target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+
+        </footer>
+
     </div>
+
 </body>
 </html>
