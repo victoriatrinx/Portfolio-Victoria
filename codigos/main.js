@@ -46,9 +46,9 @@ const projetos = [
         titulo: "IFound",
         descricao: "Plataforma web desenvolvida para facilitar a divulgação e localização de itens perdidos e encontrados no IFMA, além de permitir a publicação de doações e vendas entre estudantes. Desenvolvida com HTML, CSS, JavaScript e Supabase.",
         objetivo: "Facilitar a localização de itens perdidos e encontrados no IFMA, além de permitir a divulgação de doações e vendas entre estudantes.",
-        imagem: "../imagens/imagem-projeto-ifound.png",
+        imagem: "../imagens/img-projeto-ifonund.png",
 
-        categoria: "Desenvolvimento Web",
+        categoria: "HTML",
         nomeCategoria: "Projetos HTML",
 
         tecnologias: ["HTML", "CSS", "JavaScript", "Supabase"],
@@ -200,7 +200,6 @@ function abrirDetalhes(projeto) {
     linkGithub.hidden = !projeto.github;
     linkAplicacao.hidden = !projeto.aplicacao;
 
-    // Trocar a grade pelos detalhes
 
     grade.hidden = true;
     mensagemVazia.hidden = true;
