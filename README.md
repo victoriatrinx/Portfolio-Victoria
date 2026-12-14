@@ -1,43 +1,57 @@
+Portfólio — Victória Eduarda
 
-# Portfólio | Victória
+Bem-vindo(a) ao meu portfólio!
 
-Este repositório contém meu portfólio pessoal, desenvolvido para apresentar minha trajetória na área de tecnologia, meus conhecimentos e projetos.
+Sou estudante do curso Técnico em Informática para Internet no IFMA e estou em formação na área de desenvolvimento Front-end.
 
-## Sobre mim
+Este projeto foi desenvolvido para apresentar um pouco sobre mim, minha trajetória na tecnologia, meus conhecimentos e meus futuros projetos.
 
-Sou estudante de Técnico em Informática para Internet no IFMA e desenvolvedora Front-end em formação pelo Programa Trilhas.
+Acesse o portfólio
 
-Tenho interesse em desenvolvimento web e busco aprimorar minhas habilidades por meio de estudos e projetos práticos.
+"Visualizar meu portfólio" (https://portifolio-victoria.netlify.app)
 
-## Tecnologias utilizadas
+Tecnologias utilizadas
 
 - HTML5
 - CSS3
 - JavaScript
 
-## Funcionalidades
+Funcionalidades
 
-- Apresentação pessoal.
-- Página sobre mim.
-- Galeria de projetos organizada por categorias.
-- Visualização detalhada dos projetos.
-- Alternância entre modo claro e escuro.
-- Layout responsivo.
+- Página inicial com apresentação pessoal.
+- Página Sobre mim.
+- Página de projetos.
+- Área de acesso aos certificados.
+- Alternância entre tema claro e escuro.
+- Navegação entre as páginas.
+- Links para GitHub e LinkedIn.
 
-## Estrutura do projeto
+Estrutura do projeto
 
-- `index.html` — página inicial.
-- `sobre-mim.html` — apresentação pessoal.
-- `projetos.html` — exibição dos projetos.
-- `style.css` — estilos das páginas.
-- `main.js` — funcionalidades e interações.
+Portfolio-Victoria/
+│
+├── codigos/
+│   ├── index.html
+│   ├── sobre-mim.html
+│   ├── projetos.html
+│   ├── style.css
+│   ├── main.js
+│   │
+│   └── imagens/
+│       ├── GitHub.jpg
+│       ├── LinkedIn.jpg
+│       ├── minha foto.jpeg
+│       └── ...
+│
+└── README.md
 
-## Acesso
+Objetivo
 
-Em breve, o portfólio estará disponível online.
+Construir meu espaço profissional na área de tecnologia, registrando minha evolução como desenvolvedora e reunindo meus trabalhos em um só lugar.
 
-## Autoria
+Autoria
 
-Desenvolvido por Victória.
+Desenvolvido por Victória Eduarda Cantanhede Medeiros.
 
-GitHub: [@victoriatrinx](https://github.com/victoriatrinx)
+- GitHub: "@victoriatrinx" (https://github.com/victoriatrinx)
+- LinkedIn: "Meu perfil" (https://www.linkedin.com/in/vict%C3%B3ria-eduarda-cantanhede-medeiros-474673443/)
