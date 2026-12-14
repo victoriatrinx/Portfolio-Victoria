@@ -1,6 +1,4 @@
-// =================================
-// MODO NOTURNO
-// =================================
+
 
 const botaoTema = document.getElementById("alternar-tema");
 const iconeTema = document.getElementById("icone-tema");
@@ -40,38 +38,36 @@ if (botaoTema && iconeTema) {
 }
 
 
-// =================================
-// PROJETOS
-// =================================
 
-// Adicione seus projetos dentro desta lista.
-// Por enquanto, ela está vazia.
+// Adicione projetos 
 
 const projetos = [
     {
-        titulo: "Nome do projeto",
-        descricao: "Descrição breve do projeto.",
-        objetivo: "Qual era o objetivo do projeto.",
-        imagem: "../imagens/nome-da-imagem.png",
+        titulo: "IFound",
+        descricao: "Plataforma web desenvolvida para facilitar a divulgação e localização de itens perdidos e encontrados no IFMA, além de permitir a publicação de doações e vendas entre estudantes. Desenvolvida com HTML, CSS, JavaScript e Supabase.",
+        objetivo: "Facilitar a localização de itens perdidos e encontrados no IFMA, além de permitir a divulgação de doações e vendas entre estudantes.",
+        imagem: "../imagens/imagem-projeto-ifound.png",
 
-        categoria: "html",
+        categoria: "Desenvolvimento Web",
         nomeCategoria: "Projetos HTML",
 
-        tecnologias: ["HTML", "CSS", "JavaScript"],
+        tecnologias: ["HTML", "CSS", "JavaScript", "Supabase"],
 
         funcionalidades: [
-            "Primeira funcionalidade",
-            "Segunda funcionalidade"
+            "- Cadastro e login de usuários.",
+            "- Publicação de itens perdidos e encontrados.",
+            "- Divulgação de doações e vendas.",
+            "- Busca e filtros por categorias.",
+            "- Visualização dos detalhes das publicações.",
+            "- Perfil de usuário.",
+            "- Comunicação entre usuários.",
+            "- Denúncia e moderação de publicações."
         ],
 
-        github: "LINK_DO_GITHUB",
-        aplicacao: "LINK_DA_APLICACAO"
+        github: "https://github.com/victoriatrinx/achados-perdidos-ifma.git",
+        aplicacao: "https://ifoundif.netlify.app"
     }
 ];
-
-// =================================
-// ELEMENTOS DA PÁGINA
-// =================================
 
 const grade = document.getElementById("grade-projetos");
 const mensagemVazia = document.getElementById("mensagem-vazia");
@@ -80,10 +76,6 @@ const filtros = document.querySelectorAll(".filtro");
 const areaDetalhes = document.getElementById("detalhes-projeto");
 const botaoVoltar = document.getElementById("fechar-detalhes");
 
-
-// =================================
-// CRIAR CARTÕES
-// =================================
 
 function mostrarProjetos(categoria = "todos") {
 
@@ -136,10 +128,6 @@ function mostrarProjetos(categoria = "todos") {
 }
 
 
-// =================================
-// FILTRAR PROJETOS
-// =================================
-
 filtros.forEach(filtro => {
 
     filtro.addEventListener("click", () => {
@@ -159,9 +147,6 @@ filtros.forEach(filtro => {
 });
 
 
-// =================================
-// ABRIR DETALHES
-// =================================
 
 function abrirDetalhes(projeto) {
 
@@ -172,7 +157,7 @@ function abrirDetalhes(projeto) {
     document.getElementById("detalhe-descricao").textContent = projeto.descricao;
     document.getElementById("detalhe-objetivo").textContent = projeto.objetivo;
 
-    // Tecnologias
+    
 
     const tecnologias = document.getElementById("detalhe-tecnologias");
 
@@ -189,7 +174,6 @@ function abrirDetalhes(projeto) {
 
     });
 
-    // Funcionalidades
 
     const funcionalidades = document.getElementById("detalhe-funcionalidades");
 
@@ -205,7 +189,7 @@ function abrirDetalhes(projeto) {
 
     });
 
-    // Links
+   
 
     const linkGithub = document.getElementById("link-github");
     const linkAplicacao = document.getElementById("link-aplicacao");
@@ -233,9 +217,6 @@ function abrirDetalhes(projeto) {
 }
 
 
-// =================================
-// VOLTAR PARA A GRADE
-// =================================
 
 if (botaoVoltar) {
 
@@ -255,9 +236,5 @@ if (botaoVoltar) {
 
 }
 
-
-// =================================
-// INICIAR PÁGINA
-// =================================
 
 mostrarProjetos();
