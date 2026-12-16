@@ -39,7 +39,7 @@ if (botaoTema && iconeTema) {
 
 
 
-// Adicione projetos 
+ 
 
 const projetos = [
     {
@@ -48,7 +48,7 @@ const projetos = [
         objetivo: "Facilitar a localização de itens perdidos e encontrados no IFMA, além de permitir a divulgação de doações e vendas entre estudantes.",
         imagem: "../imagens/img-projeto-ifonund.png",
 
-        categoria: "HTML",
+        categoria: "html",
         nomeCategoria: "Projetos HTML",
 
         tecnologias: ["HTML", "CSS", "JavaScript", "Supabase"],

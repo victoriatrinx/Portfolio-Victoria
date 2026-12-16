@@ -451,9 +451,9 @@ body {
 .detalhes-conteudo {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: start;
+    align-items: stretch;
     gap: 36px;
-
+    
     padding: 24px;
 
     border: 1px solid var(--borda);
@@ -461,12 +461,16 @@ body {
 
     background: var(--fundo);
 }
+.detalhes-imagem {
+    height: 100%;
+}
 
 .detalhes-imagem img {
     display: block;
     width: 100%;
+    height: 100%;
     min-height: 300px;
-    max-height: 500px;
+    max-height: none;
 
     border-radius: 8px;
     object-fit: cover;
