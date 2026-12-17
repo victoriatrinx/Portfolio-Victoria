@@ -66,6 +66,33 @@ const projetos = [
 
         github: "https://github.com/victoriatrinx/achados-perdidos-ifma.git",
         aplicacao: "https://ifoundif.netlify.app"
+    },
+        {
+        titulo: "Formulário de inscrição — Programa Trilhas",
+
+        descricao: "Formulário web desenvolvido em dupla como atividade prática do Programa Trilhas, com campos para preenchimento de dados pessoais e inscrição.",
+
+        objetivo: "Praticar a construção de formulários e a integração entre HTML, CSS e JavaScript.",
+
+        imagem: "../imagens/formularioimg.jpeg",
+
+        categoria: "trilhas",
+        nomeCategoria: "Exercícios Trilhas",
+
+        tecnologias: ["HTML", "CSS", "JavaScript"],
+
+        funcionalidades: [
+            "Preenchimento de dados pessoais.",
+            "Campo de data de nascimento.",
+            "Campo de CPF.",
+            "Seleção de sexo.",
+            "Preenchimento de e-mail e telefone.",
+            "Aceite dos termos e da política de privacidade.",
+            "Botões para cancelar e realizar inscrição."
+        ],
+
+        github: "COLE_AQUI_O_LINK_DO_REPOSITORIO",
+        aplicacao: ""
     }
 ];
 
